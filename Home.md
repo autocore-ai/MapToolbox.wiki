@@ -25,3 +25,5 @@ Unity is a powerful tool for 3D Application develop, but too mass to create vect
 * Switch the Scene View to top and orthographic view will be easy to edit lines.
 * Signal Light object should be attached to one or more Stop Line object, otherwise not work.
 * Signal Light should only match green(pass) signal position and direction currently.
+### Watch the video
+[![Watch the video](https://img.youtube.com/vi/WTRHPs8pN04/0.jpg)](https://youtu.be/WTRHPs8pN04)
